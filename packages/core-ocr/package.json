@@ -1,0 +1,11 @@
+{
+  "name": "@monetag/core-ocr",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "dependencies": {
+    "@monetag/core-shared": "*"
+  }
+}

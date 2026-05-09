@@ -1,0 +1,21 @@
+{
+  "name": "monetag-tools",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @monetag/web",
+    "build": "npm run build -w @monetag/web",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "next lint -w @monetag/web"
+  },
+  "devDependencies": {
+    "@netlify/functions": "^5.2.0",
+    "@types/node": "^20.12.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  }
+}
